@@ -1,5 +1,7 @@
 # SOTA Auditor — Protocolo Diablo
 
+> **In English.** SOTA Auditor is a Streamlit app that checks whether a claim, an equation or a research gap has support in the indexed literature. It queries free public APIs (Semantic Scholar, arXiv, Crossref, OpenAlex, PubMed) and reports what it finds. Any field it cannot confirm from a successful API response is marked `NULL DECLARATION` instead of being guessed: the app never invents a DOI, author, year or abstract. It reads metadata only, not the mathematical content of the papers. The documentation below is in Spanish.
+
 Verificador de estado del arte usando APIs académicas públicas y gratuitas
 (Semantic Scholar, arXiv, Crossref, OpenAlex, PubMed).
 
